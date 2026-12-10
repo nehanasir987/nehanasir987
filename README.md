@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Neha Nasir 👋</h1>
 
 <p align="center">
-  <b>Python Web Developer | BS Information Technology Graduate</b><br>
+  <b>Python Web Developer | Odoo ERP Developer | BS Information Technology Graduate</b><br>
   Building ERP solutions, web applications and AI-powered tools with Python, Django, Odoo and PostgreSQL<br><br>
   <img src="https://komarev.com/ghpvc/?username=nehanasir987&label=Profile%20Views&color=714b67&style=flat" alt="profile views" />
 </p>
@@ -47,12 +47,13 @@
 ![Netlify](https://img.shields.io/badge/NETLIFY-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge)
 
+---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=nehanasir987&show_icons=true&bg_color=1a1423&title_color=ff8fb8&text_color=e8d9f2&icon_color=b794f6&border_color=3b2a4d&border_radius=10" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nehanasir987&layout=donut&bg_color=1a1423&title_color=ff8fb8&text_color=e8d9f2&border_color=3b2a4d&border_radius=10" />
+  <img height="180" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="180" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 ---
@@ -100,17 +101,3 @@ I'm open to opportunities in **Python, Django and Odoo development**. Feel free 
 </p>
 
 <p align="center"><i>⭐ Thanks for visiting my profile!</i></p>
-<!--
-**nehanasir987/nehanasir987** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
