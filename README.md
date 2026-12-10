@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Neha Nasir 👋</h1>
 
 <p align="center">
-  <b>Python Web Developer | Odoo ERP Developer | BS Information Technology Graduate</b><br>
+  <b>Python Web Developer | BS Information Technology Graduate</b><br>
   Building ERP solutions, web applications and AI-powered tools with Python, Django, Odoo and PostgreSQL<br><br>
   <img src="https://komarev.com/ghpvc/?username=nehanasir987&label=Profile%20Views&color=714b67&style=flat" alt="profile views" />
 </p>
