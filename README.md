@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Neha Nasir 👋</h1>
+<h1 align="center">Hi, I'm Neha Nasir </h1>
 
 <p align="center">
   <b>Python Web Developer | BS Information Technology Graduate</b><br>
