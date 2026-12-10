@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nehanasir987/nehanasir987/main/assets/header.svg" width="100%" alt="Neha Nasir - Python Web Developer" />
+  <img src="https://raw.githubusercontent.com/nehanasir987/nehanasir987/header.svg" width="100%" alt="Neha Nasir - Python Web Developer" />
 </p>
 
 <h1 align="center">Hi, I'm Neha Nasir 👋</h1>
