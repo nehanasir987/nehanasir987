@@ -52,33 +52,6 @@
 ![VS Code](https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge)
 
 
-## 📂 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| 🤖 [**AI-Powered LinkedIn Content Automation Platform**](https://github.com/nehanasir987/REPO-NAME) | Generates and optimizes professional LinkedIn posts automatically using OpenAI APIs | Python, OpenAI API, PostgreSQL |
-| 🎓 [**Integrity: E-Learning & Career Support Platform**](https://github.com/nehanasir987/REPO-NAME) | Full e-learning system with enrollment, quizzes and certificates, plus a resume builder and Google Gemini chatbot for student support | Python, HTML, CSS, PostgreSQL |
-| ✍️ [**Personal Blog Platform**](https://github.com/nehanasir987/REPO-NAME) | Admin-moderated blog with category filtering, post submission and responsive views | Python, HTML, CSS, PostgreSQL |
-| 🌐 [**Personal Portfolio Website**](https://github.com/nehanasir987/REPO-NAME) | Django portfolio showcasing skills and projects, with a secure contact form and dynamic project updates | Django, HTML, CSS, PostgreSQL |
-
----
-
-## 🚀 Currently Working On
-
-- 🔨 Customizing and building Odoo ERP modules
-- ✍️ Improving my **Personal Blog Platform**
-- 🧠 Learning Generative AI and building AI-powered applications
-
----
-
-## 🎓 Education & Certification
-
-- 🎓 **BS Information Technology**: University of Education, Township Campus, Lahore (2021 – 2025)
-- 📘 **Intermediate in Computer Science (ICS)**: Meridians Group of Colleges, Lahore (2019 – 2021)
-- 🏅 **Certificate of Participation**: 2nd International Conference on RACSIT, University of Education, Lahore
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
