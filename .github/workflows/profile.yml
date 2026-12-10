@@ -1,9 +1,10 @@
+# Save as: .github/workflows/profile.yml  (inside the nehanasir987/nehanasir987 repo)
 name: Update Profile Cards
 
 on:
   schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
+    - cron: "0 0 * * *"      # runs every day
+  workflow_dispatch:          # lets you run it by hand
 
 permissions:
   contents: write
