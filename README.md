@@ -16,10 +16,8 @@
 ## 👩‍💻 About Me
 
 - 🐍 Python Developer with hands-on experience in **Odoo ERP customization** and web development
-- 🏢 Currently working as an **Odoo Developer at HST Odoo ERP**
 - 🤖 Exploring **Generative AI**: prompt engineering, LLM fundamentals and AI-powered applications
 - 🔌 Familiar with **REST APIs** and database management
-- 🎓 **BS Information Technology**, University of Education, Lahore (2021 – 2025)
 - 🎯 Passionate about solving real-world problems and writing efficient, maintainable software
 
 ---
