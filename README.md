@@ -4,11 +4,9 @@
   <img src="https://raw.githubusercontent.com/nehanasir987/nehanasir987/main/assets/header.svg" width="100%" alt="Neha Nasir - Python Web Developer" />
 </p>
 
-<h1 align="center">Hi, I'm Neha Nasir 👋</h1>
-
 <p align="center">
-  <b>Python Web Developer | BS Information Technology Graduate</b><br>
-  Building ERP solutions, web applications and AI-powered tools with Python, Django, Odoo and PostgreSQL<br><br>
+  <b>👋 Welcome to my profile</b><br>
+  BS Information Technology Graduate building ERP solutions, web applications and AI-powered tools<br><br>
   <img src="https://komarev.com/ghpvc/?username=nehanasir987&label=Profile%20Views&color=714b67&style=flat" alt="profile views" />
 </p>
 
