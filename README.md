@@ -11,11 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/neha-nasir" title="Open my LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:neha.nasir923@gmail.com" title="Send me an email"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<p align="center">
   <a href="#about" title="Who I am"><img src="https://img.shields.io/badge/ABOUT-714B67?style=for-the-badge" alt="ABOUT" /></a> <a href="#stack" title="Tools I use"><img src="https://img.shields.io/badge/TECH_STACK-714B67?style=for-the-badge" alt="TECH_STACK" /></a> <a href="#stats" title="My GitHub numbers"><img src="https://img.shields.io/badge/STATS-714B67?style=for-the-badge" alt="STATS" /></a> <a href="#snake" title="Contribution graph"><img src="https://img.shields.io/badge/SNAKE-714B67?style=for-the-badge" alt="SNAKE" /></a> <a href="#journey" title="My timeline"><img src="https://img.shields.io/badge/JOURNEY-714B67?style=for-the-badge" alt="JOURNEY" /></a> <a href="#connect" title="Get in touch"><img src="https://img.shields.io/badge/CONNECT-714B67?style=for-the-badge" alt="CONNECT" /></a>
 </p>
 
@@ -24,30 +19,18 @@
 <a id="about"></a>
 ## 👩‍💻 About Me
 
-<details open>
-<summary><b>What I do</b></summary>
-<br>
+<img src="https://img.shields.io/badge/WHAT%20I%20DO-C2417A?style=for-the-badge" alt="What I do" />
 
 - 🐍 Python Developer with hands-on experience in **Odoo ERP customization** and web development
 - 🔌 Familiar with **REST APIs** and database management
 
-</details>
+<img src="https://img.shields.io/badge/EXPLORING-7C4DCC?style=for-the-badge" alt="Exploring" />
 
-<details open>
-<summary><b>What I'm exploring</b></summary>
-<br>
+- 🤖 **Generative AI**: prompt engineering, LLM fundamentals and AI-powered applications
 
-- 🤖 Exploring **Generative AI**: prompt engineering, LLM fundamentals and AI-powered applications
+<img src="https://img.shields.io/badge/WHAT%20DRIVES%20ME-2A9D8F?style=for-the-badge" alt="What drives me" />
 
-</details>
-
-<details open>
-<summary><b>What drives me</b></summary>
-<br>
-
-- 🎯 Passionate about solving real-world problems and writing efficient, maintainable software
-
-</details>
+- 🎯 Solving real-world problems and writing efficient, maintainable software
 
 <p align="right"><a href="#top" title="Jump to the top">⬆ Back to top</a></p>
 
@@ -156,8 +139,6 @@ Now          >  Odoo ERP, Django and AI-powered applications
 <p align="center">
   <img src="https://raw.githubusercontent.com/nehanasir987/nehanasir987/main/assets/open-to-work.svg" width="360" alt="Open to Python, Django and Odoo roles" />
 </p>
-
-<p align="center">I'm open to opportunities in <b>Python, Django and Odoo development</b>. Feel free to reach out!</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/neha-nasir" title="Open my LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
