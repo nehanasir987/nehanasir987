@@ -1,1 +1,18 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="Neha Nasir - Python Web Developer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1423"/><stop offset=".55" stop-color="#2a1a3a"/><stop offset="1" stop-color="#3b1f4d"/></linearGradient>
+<linearGradient id="tx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8fb8"/><stop offset="1" stop-color="#b794f6"/></linearGradient>
+<style>
+.n{font:700 60px 'Segoe UI',Arial,sans-serif}
+.r{font:600 24px 'Courier New',monospace;fill:#e8d9f2;opacity:0;animation:f 12s infinite}
+.r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}
+.s{font:400 15px 'Segoe UI',Arial,sans-serif;fill:#9d8ab0;letter-spacing:3px}
+@keyframes f{0%{opacity:0;transform:translateY(10px)}5%{opacity:1;transform:translateY(0)}22%{opacity:1;transform:translateY(0)}27%{opacity:0;transform:translateY(-10px)}100%{opacity:0}}
+</style>
+</defs>
+<rect x="1" y="1" width="998" height="238" rx="18" fill="url(#bg)" stroke="#3b2a4d" stroke-width="2"/>
+<circle cx="90" cy="50" r="38" fill="#ff8fb8" opacity="0.18"><animate attributeName="cy" values="50;36;50" dur="6s" repeatCount="indefinite"/></circle><circle cx="910" cy="170" r="52" fill="#b794f6" opacity="0.14"><animate attributeName="cy" values="170;156;170" dur="8s" repeatCount="indefinite"/></circle><circle cx="780" cy="40" r="22" fill="#ff8fb8" opacity="0.2"><animate attributeName="cy" values="40;26;40" dur="5s" repeatCount="indefinite"/></circle><circle cx="200" cy="190" r="26" fill="#b794f6" opacity="0.16"><animate attributeName="cy" values="190;176;190" dur="7s" repeatCount="indefinite"/></circle><circle cx="520" cy="30" r="16" fill="#ff8fb8" opacity="0.22"><animate attributeName="cy" values="30;16;30" dur="4s" repeatCount="indefinite"/></circle>
+<text class="n" x="500" y="95" text-anchor="middle" fill="url(#tx)">Neha Nasir</text>
+<text class="r r1" x="500" y="152" text-anchor="middle">Python Web Developer</text><text class="r r2" x="500" y="152" text-anchor="middle">Odoo ERP Customization</text><text class="r r3" x="500" y="152" text-anchor="middle">Django &amp; REST APIs</text><text class="r r4" x="500" y="152" text-anchor="middle">Exploring Generative AI</text>
+<text class="s" x="500" y="205" text-anchor="middle">PYTHON  •  DJANGO  •  ODOO  •  POSTGRESQL</text>
+</svg>
